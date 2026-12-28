@@ -43,5 +43,6 @@ Publishing requires a clean, up-to-date `main` branch. If another device publish
 - Drafts and local image uploads live under `.blog-admin/local/`, which Git ignores. They stay in the current clone. Back them up before removing it.
 - The repository is public. Publishing adds the Markdown in `.blog-admin/posts/`, the generated HTML, and images referenced by the post. Remove private notes from the Markdown and sensitive image metadata before publishing.
 - The editor uses the existing HTML as its template. Use the editor for article updates so that the Markdown, article page and both listings stay consistent.
+- GitHub Pages builds the root of `main`. Keep `_config.yml` so the build includes `_astro/` and excludes the local tools. Adding `.nojekyll` would bypass those exclusions.
 
 Run `npm test` to check rendering, the local API and Git publishing against isolated temporary repositories.

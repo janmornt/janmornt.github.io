@@ -1,0 +1,11 @@
+# GitHub Pages copies the existing static HTML. Keep the exported Astro assets
+# and leave editor sources, tests and setup files out of the deployed site.
+include:
+  - _astro
+exclude:
+  - .blog-admin
+  - node_modules
+  - package.json
+  - package-lock.json
+  - README.md
+  - Start blog.cmd
