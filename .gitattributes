@@ -1,0 +1,4 @@
+/.blog-admin/** text eol=lf
+/blog/images/** binary
+/package*.json text eol=lf
+*.cmd text eol=crlf

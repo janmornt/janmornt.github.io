@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Blog studio · janmornt</title>
+  <link rel="icon" href="/_astro/crest.CNZdYL0j_1trWFV.png">
+  <link rel="stylesheet" href="/admin/style.css">
+  <script type="module" src="/admin/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap flex">
+      <a id="brand" href="/admin/"><span class="ring"></span>janmornt</a>
+      <span class="divider"></span><span class="app-name">Blog studio</span>
+      <span class="fill"></span>
+      <span class="local"><i></i>Local only</span>
+      <a class="view" href="/blog/" target="_blank" rel="noopener">View blog <span data-icon="external"></span></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="notice" role="status" hidden></div>
+    <section id="library">
+      <div class="flex hero">
+        <h1>Posts</h1>
+        <img class="ribbon" src="/_astro/ribbon.PWECQ3Zc_2tTyNU.webp" alt="">
+        <span class="fill"></span>
+        <button class="primary" id="new" disabled><span data-icon="plus"></span>New post</button>
+      </div>
+      <div class="flex filters">
+        <div id="tabs" class="flex" role="group" aria-label="Post filters">
+          <button data-filter="all" aria-pressed="true">All posts <small></small></button>
+          <button data-filter="published" aria-pressed="false">Published <small></small></button>
+          <button data-filter="draft" aria-pressed="false">Drafts <small></small></button>
+        </div>
+        <label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search posts" aria-label="Search posts"></label>
+      </div>
+      <div class="row labels"><span>Title</span><span>Status</span><span>Post date</span><span></span></div>
+      <div id="posts" aria-live="polite">Opening your library…</div>
+      <div class="foot flex"><span id="summary"></span><span class="fill"></span><span id="git"></span></div>
+    </section>
+    <section id="editor" hidden>
+      <div class="flex actions">
+        <button class="plain" id="back"><span data-icon="back"></span>Posts</button>
+        <span id="status" class="muted" role="status"></span>
+        <span class="fill"></span>
+        <button id="save">Save draft</button>
+        <button id="publish" class="primary">Publish <span data-icon="up"></span></button>
+      </div>
+      <div class="sheet">
+        <textarea rows="1" id="title" aria-label="Post title" placeholder="Post title" maxlength="250"></textarea>
+        <div class="metadata flex">
+          <label><span data-icon="date"></span><input type="date" aria-label="Post date" id="date"></label>
+          <label><span data-icon="link"></span>/blog/<input id="slug" aria-label="Post URL" placeholder="post-url" maxlength="100" spellcheck="false" autocapitalize="none"></label>
+        </div>
+        <div class="flex bar">
+          <div class="flex modes"><button id="write" aria-pressed="true">Write</button><button id="preview" aria-pressed="false"><span data-icon="eye"></span>Preview</button></div>
+          <span class="fill"></span>
+          <div id="format" class="flex" role="group" aria-label="Markdown formatting">
+            <button data-action="heading" title="Heading">H2</button>
+            <button data-action="bold" title="Bold (Ctrl+B)"><b>B</b></button>
+            <button data-action="italic" title="Italic (Ctrl+I)"><em>I</em></button>
+            <button data-action="quote" title="Block quote"><span data-icon="quote"></span></button>
+            <button data-action="list" title="List"><span data-icon="list"></span></button>
+            <button data-action="code" title="Inline code"><span data-icon="code"></span></button>
+            <button data-action="link" title="Link (Ctrl+K)"><span data-icon="link"></span></button>
+            <button id="image" title="Upload image"><span data-icon="image"></span></button>
+            <input type="file" accept="image/jpeg,image/png,image/webp,image/gif" id="file" hidden>
+          </div>
+        </div>
+        <textarea id="body" aria-label="Post body" placeholder="Start writing in Markdown…" spellcheck="true"></textarea>
+        <iframe id="frame" sandbox="allow-same-origin" title="Article preview" hidden></iframe>
+        <div class="flex end muted"><span id="count"></span><span class="fill"></span><span id="hint">Markdown</span></div>
+      </div>
+      <p class="note">Drafts stay on this device. Publishing pushes the post and its images to GitHub Pages.</p>
+    </section>
+  </main>
+  <dialog id="confirm" aria-labelledby="dialog-title" aria-describedby="explain">
+    <h2 id="dialog-title"></h2><p id="explain"></p>
+    <div class="flex"><span class="fill"></span><button id="cancel" autofocus>Cancel</button><button id="accept"></button></div>
+  </dialog>
+</body>
+</html>

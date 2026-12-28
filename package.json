@@ -1,0 +1,15 @@
+{
+  "name": "janmornt-portfolio",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node .blog-admin/server.mjs",
+    "test": "node --test .blog-admin/git.test.mjs .blog-admin/render.test.mjs .blog-admin/server.test.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "15.2.2",
+    "turndown": "7.2.5"
+  }
+}
