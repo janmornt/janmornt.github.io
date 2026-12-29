@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Aeijaei’s personal website. Computer Science at Western Sydney University, projects, writing and recent work."><link rel="icon" href="/_astro/crest.CNZdYL0j_1trWFV.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="/_astro/crest.CNZdYL0j_2nFGP0.png" sizes="180x180"><title>I Designed an Agentic Architecture to Simulate Real-World Software Engineering Workflows — Aeijaei</title><script>
+      try { if(localStorage.getItem('janmornt-theme')==='dark')document.documentElement.dataset.theme='dark'; } catch {}
+    </script><style>.end[data-astro-cid-zg7dkzxc]{text-align:center;margin-top:44px}.options[data-astro-cid-zg7dkzxc]{justify-content:space-between;display:flex}h1[data-astro-cid-zg7dkzxc]{overflow-wrap:anywhere;letter-spacing:-.05em;font-size:clamp(2.15rem,5.3vw,3.6rem)}p[data-astro-cid-zg7dkzxc].kicker{margin:20px 0 38px}</style><link rel="stylesheet" href="/_astro/Site.PObh_wPT.css"></head><body id="top"><a class="skip" href="#main">Skip to content</a><header class="header wrap"><a class="wordmark" href="/" aria-label="janmornt home"><span aria-hidden="true" class="ring interactive" style="--ink-ring:url(&quot;/_astro/ring-ink.2MBImP5D_ZCt47f.webp&quot;);--silver-ring:url(&quot;/_astro/ring-silver.k2bHftOq_2pUMSO.webp&quot;);--ink-spin:url(&quot;/_astro/ring-ink.BJ9pdvYD_1tyLHp.webp&quot;);--silver-spin:url(&quot;/_astro/ring-silver.CulsMWhX_Z1pNJja.webp&quot;)" data-astro-cid-bbd3a5wl></span>janmornt</a><nav aria-label="Main navigation" id="nav"><a href="/" data-name="Home">Home</a><a href="/#projects" data-name="Projects">Projects</a><a href="/blog/" data-name="Blog" aria-current="page">Blog</a><a href="/#about" data-name="About">About</a><a href="/#activity" data-name="Activity">Activity</a></nav><div class="tools"><button type="button" id="theme" class="tool" aria-label="Switch to dark mode"><span class="light-only">Dark</span><span class="dark-only">Light</span></button><button type="button" id="menu" class="tool" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span class="menu-closed">Menu</span><span class="menu-open">Close</span></button></div></header><main id="main" class="wrap"><article class="narrow" data-astro-cid-zg7dkzxc><div class="options" data-astro-cid-zg7dkzxc><a class="back" href="/blog/" data-astro-cid-zg7dkzxc>All posts</a></div><h1 data-astro-cid-zg7dkzxc>I Designed an Agentic Architecture to Simulate Real-World Software Engineering Workflows</h1><p class="kicker" data-astro-cid-zg7dkzxc>Aeijaei · <time datetime="2026-12-29" data-astro-cid-zg7dkzxc>29 Dec 2026</time> · 4 min read</p><div class="prose" data-astro-cid-zg7dkzxc><p>As a first-year Computer Science student, one of my biggest concerns about the rapid development of AI is how easily I could graduate knowing how to build software without fully understanding how to engineer it.</p>
+<p>I use Codex almost every day. And the more capable it becomes, the more tempting it is to delegate the very problems I should be learning to solve.</p>
+<p>At the same time, I think there's an opportunity that students like myself could take advantage of.</p>
+<p>What if I could use AI to simulate the experience of working within a software engineering team, even when I'm developing a personal project alone?</p>
+<p>This led me to design an agentic architecture consisting of two separate teams, each composed of specialised AI agents with their own responsibilities, limitations and review processes.</p>
+<h2>The GitHub Team</h2>
+<p>The first team is responsible for investigating issues and preparing implementation plans before development begins.</p>
+<p>I wanted to introduce a process that would force me to think more critically about the problems I'm trying to solve before jumping straight into implementation.</p>
+<p><img src="/blog/images/fdda41b245d3650933df3dd2273e89f0712c66a1178eda76fb84c59e06907e6d.png" alt="GitHub team workflow showing how bug reports and feature requests become issue and implementation reports"></p>
+<h3>Issue investigation</h3>
+<p>Whenever I encounter a potential bug, I'm responsible for describing the problem, explaining the expected behaviour and providing instructions to reproduce it.</p>
+<p>The QA Engineer then attempts to reproduce the issue, while the Analyst investigates its root cause.</p>
+<p>One design decision I particularly wanted to incorporate was having two independently proposed solutions.</p>
+<ul>
+<li>The Solution Architect proposes a technical solution based on the root cause.</li>
+<li>I propose my own solution from the user's perspective.</li>
+</ul>
+<p>Both proposals must undergo validation before being included in the final issue report.</p>
+<p>This gives me an opportunity to compare my own reasoning against an alternative approach and understand where my assumptions might be wrong.</p>
+<h3>Implementation planning</h3>
+<p>For new features, I'm responsible for defining what I want to build, how it should behave and its priority.</p>
+<p>The QA Engineer identifies potential gaps in my requirements, affected components, possible regressions and implementation complexity.</p>
+<p>The resulting report is then passed to the Software Engineering Team.</p>
+<h2>The Software Engineering Team</h2>
+<p>This is where most of the technical decision-making and development takes place.</p>
+<p><img src="/blog/images/6cae218b392f28d8a4d9594872c5df7b1a59c116a8b58fec7569ae414a10e8da.png" alt="Software engineering team workflow from report through planning, implementation, testing and human approval to merge"></p>
+<p>The team reviews the report, investigates the supporting evidence and determines whether further clarification is necessary.</p>
+<p>The Solution Architect then presents revised solutions and alternatives, while the Planner breaks the selected approach into smaller technical tasks.</p>
+<p>However, there's one role in this architecture that I've deliberately reserved for myself.</p>
+<p><strong>The programmer.</strong></p>
+<p>I'm responsible for implementing the solution, understanding the existing codebase and testing my changes before submitting them for review.</p>
+<p>The QA Engineer and Reviewer can challenge my implementation, identify potential regressions and request changes. Any newly discovered issues can be documented and investigated separately.</p>
+<p>Ultimately, I retain responsibility for deciding whether the changes are ready to be merged.</p>
+<h2>Am I still vibe coding?</h2>
+<p>While designing this architecture, I realised something.</p>
+<p>I could write every single line of code myself and still become overly dependent on AI.</p>
+<p>If an agent identifies the problem, determines its root cause, designs the solution and breaks it down into individual programming tasks, how much problem-solving am I actually doing?</p>
+<p>This is something I intend to address by introducing a few constraints.</p>
+<ul>
+<li>I must attempt to solve a problem before requesting a proposed solution.</li>
+<li>I must be able to justify my architectural decisions.</li>
+<li>Agents should provide progressively more detailed assistance when I'm stuck.</li>
+<li>I must understand and explain every change before approving it.</li>
+</ul>
+<p>These constraints will inevitably slow down development. As a student, that's a trade-off I'm willing to make.</p>
+<h2>Can AI actually teach me how to work in a team?</h2>
+<p>There are obvious limitations to this approach.</p>
+<p>AI agents cannot fully replicate the experience of working with people who have their own opinions, competing priorities, deadlines and personalities.</p>
+<p>There's also the question of whether introducing multiple specialised agents creates unnecessary complexity for relatively simple projects.</p>
+<p>These are things I intend to explore as I implement and refine this architecture.</p>
+<p>For now, I'm interested in whether regularly practising requirements analysis, technical communication, code reviews and architectural decision-making could better prepare me for working in an actual software engineering team.</p>
+<p>And perhaps the best way to measure whether this experiment succeeds is to occasionally turn off every agent and see how much I can accomplish on my own.</p>
+</div><div class="end" data-astro-cid-zg7dkzxc><span class="artwork ribbon" data-astro-cid-ccg5yoga><img src="/_astro/ribbon.PWECQ3Zc_2tTyNU.webp" alt loading="eager" data-astro-cid-ccg5yoga="true" decoding="async" width="468" height="156"></span></div></article></main><footer class="wrap"><span>© 2026 <span class="artwork signoff" data-astro-cid-ccg5yoga><img src="/_astro/signature-left.BiHMFLc0_1AvLwE.webp" alt="Aeijaei" loading="lazy" data-astro-cid-ccg5yoga="true" decoding="async" width="972" height="324"></span></span><a href="#top">Back to top</a></footer><script type="module">var e=document.getElementById(`theme`),t=document.documentElement,n=()=>e.setAttribute(`aria-label`,t.dataset.theme===`dark`?`Switch to light mode`:`Switch to dark mode`);n(),e.addEventListener(`click`,()=>{t.dataset.theme=t.dataset.theme===`dark`?`light`:`dark`;try{localStorage.setItem(`janmornt-theme`,t.dataset.theme)}catch{}n()});var r=document.getElementById(`menu`),i=document.querySelector(`header.header`),a=()=>r.getAttribute(`aria-expanded`)===`true`;function o(e){r.setAttribute(`aria-expanded`,String(e)),r.setAttribute(`aria-label`,e?`Close menu`:`Menu`),i.toggleAttribute(`data-open`,e)}if(r.addEventListener(`click`,()=>o(!a())),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&a()&&(o(!1),r.focus())}),document.addEventListener(`click`,e=>{(!i.contains(e.target)||e.target.closest(`a`))&&o(!1)}),i.addEventListener(`focusout`,e=>{e.relatedTarget&&!i.contains(e.relatedTarget)&&o(!1)}),location.pathname===`/`){let e=Array.from(document.querySelectorAll(`nav a`));function t(){let t=e.find(e=>e.hash&&e.hash===location.hash)||e[0];e.forEach(e=>{e===t?e.setAttribute(`aria-current`,`page`):e.removeAttribute(`aria-current`)})}t(),addEventListener(`hashchange`,t)}</script></body></html>
